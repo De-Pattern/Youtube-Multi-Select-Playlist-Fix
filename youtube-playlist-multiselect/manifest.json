@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Playlist Multi-Select",
+  "version": "4.0.0",
+  "description": "Keeps YouTube's \"Save to playlist\" menu open so you can pick several playlists, with live bookmark icons.",
+  "homepage_url": "https://github.com/De-Pattern/Youtube-Multi-Select-Playlist-Fix",
+  "minimum_chrome_version": "111",
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ],
+  "action": {
+    "default_title": "YouTube Playlist Multi-Select",
+    "default_icon": { "16": "icon16.png", "24": "icon24.png", "32": "icon32.png" }
+  },
+  "icons": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" }
+}
